@@ -1,66 +1,82 @@
 # Event Attendance & Community Engagement Intelligence
 
-A business intelligence case study built for **CSYEN** (Community Sports & Youth Engagement Network), a fictional Kenyan community sports organisation. This project investigates the gap between event registrations and actual attendance, measures participant retention, ranks event performance, and forecasts future attendance to support management decision-making.
+Why do people register for community events and then not show up? This business intelligence case study looks at attendance, retention and event performance for **CSYEN** (Community Sports & Youth Engagement Network), a fictional Kenyan community sports organisation.
 
-> **Note:** This is a portfolio case study built on a synthetic dataset. It demonstrates an end-to-end business analysis and BI workflow, not findings about a real organisation.
+> **Note:** The data is synthetic and was generated in Python. The project shows an end-to-end analysis workflow, not findings about a real organisation.
 
-## The Business Problem
+![Executive overview dashboard](visuals/executive_community_dashboard_page1.png)
 
-CSYEN runs sports tournaments, youth training, community outreach and workshops across six Kenyan counties. Registration numbers look healthy, but actual attendance is inconsistent, making it hard to plan venues, staffing and outreach investment. Management needed to understand why people register but don't show up, which events and locations perform best, whether participants return, and whether future attendance can be forecast.
+## Key findings
 
-## What This Project Covers
+- **The bigger drop-off comes after the first event.** 30.0% of attendees came only once, while 10.3% of people who registered for an event that went ahead never attended any.
+- **Sports draw the strongest turnout.** Football (75.3%) and netball (72.7%) tournaments lead. Community networking events trail at 49.6%.
+- **Almost a third of eligible registrations are no-shows.** Attendance is 62.5%, no-shows 31.8% and participant cancellations 5.6%.
 
-- Business requirements definition and KPI framework
-- A realistic synthetic relational dataset (1,400 participants, 180 events, 5,000 registrations, ~17 months)
-- Data quality assessment and cleaning in Python
-- Exploratory analysis of attendance, retention, no-show drivers and event performance
-- A simple, honestly-evaluated attendance forecast (moving average vs. linear trend)
-- A 3-page interactive Power BI dashboard
-- A written management report with specific, prioritised recommendations
+## The business problem
 
-## Tools Used
+CSYEN runs tournaments, youth training, outreach and workshops across six counties. Registration numbers look healthy, but uneven attendance makes it hard to plan venues, staffing and outreach spend. Management wants to know why people don't show up, which events and locations perform best, whether participants return, and whether attendance can be forecast.
 
-- **Python** (Pandas, NumPy, Matplotlib, Seaborn) in Google Colab, for data generation, cleaning, analysis and forecasting
-- **Power BI Desktop**, for the interactive dashboard and DAX measures
-- **Microsoft Word**, for the final management report
+## Headline numbers
 
-## Dataset
+| Measure | Result |
+|---|---|
+| Participants / events / registrations | 1,400 / 180 / 5,000 |
+| Attendance rate (excluding cancelled events) | 62.5% |
+| Attendees who came 2+ times | 70.0% (753 of 1,076) |
+| All participants who attended 2+ times | 53.8% |
+| 180-day retention (cohort of 573) | 74.9% |
+| Average capacity utilisation | 31.4% |
+| Events cancelled by the organisation | 8.3% (15 of 180) |
 
-Four linked tables: Participants, Events, Registrations (the core fact table) and Engagement (a derived participant-level summary). Full column definitions are in `data/processed/data_dictionary.csv`.
+No-shows were also slightly lower for people who registered within a week of the event (27.9%) than for those who registered 15 to 45 days ahead (about 33%).
 
-## Key Findings
+## Recommendations
 
-- **62.4%** overall attendance rate, against a **31.7%** no-show rate
-- Football and netball tournaments draw the strongest crowds (71-76% attendance); community networking events lag at 46.5%
-- **52.1%** of participants attend 2+ events, and **74.9%** of a tracked cohort return within 180 days of their first event, meaning retention is strong once someone engages
-- **24.4%** of everyone who registers never attends a single event; this is the organisation's biggest opportunity area, larger than post-first-event dropout
-- Events run at only **31.2%** average capacity utilisation, suggesting capacity is often planned well above realistic turnout
-- A simple linear trend forecast outperforms a flat moving average for predicting monthly attendance, though both carry a ~35% margin of error due to genuine month-to-month volatility in the data
+1. Follow up with first-time attendees and invite them to a specific next event.
+2. Send reminders to people who register more than two weeks ahead.
+3. Review the format of networking events and career workshops.
+4. Find out why the organisation cancels events.
+5. Reach out to the 134 participants in the at-risk / lapsed segment.
+6. Compare planned capacity with past turnout before booking venues.
+
+## Forecast
+
+I tested two simple methods on the last three months of data. A linear trend had a lower average error than a three-month moving average (88 vs. 101 attendees per month), but their percentage errors were almost the same (about 35%). Treat the forecast as a rough direction only.
 
 ## Dashboard
 
-The Power BI file (`dashboard/EVENTS_INTELLIGENCE_DASHBOARD.pbix`) has three pages:
+The Power BI file is in [`dashboard/`](dashboard/). The executive overview is shown at the top of this page.
 
-1. **Executive Overview** - headline KPIs, monthly registration vs. attendance trend, attendance by category and location, participant segments
-2. **Retention & Engagement** - repeat participation and retention rates, participation frequency distribution, engagement segmentation
-3. **Event Performance & Forecast** - top performing events, capacity utilisation by category, actual vs. forecast attendance
+### Retention and engagement
 
-Screenshots of each page are in `visuals/`.
+How often people come back, and which engagement segment they fall into.
 
-## Recommendations (Summary)
+![Retention and engagement dashboard](visuals/executive_community_dashboard_page3.png)
 
-1. Send reminder messages to first-time registrants, since nearly a quarter never attend at all
-2. Set event capacity based on each category and location's historical turnout, rather than a standard default
-3. Review the format of underperforming event types (networking events, career workshops)
-4. Add reminder touchpoints for registrants who sign up far in advance, since they show a higher no-show rate
-5. Investigate the root causes behind the organisation's own event cancellations (8.3% of scheduled events)
-6. Launch targeted outreach to the at-risk/lapsed participant segment before they fully disengage
+### Event performance and forecast
 
-Full detail and supporting evidence for each recommendation is in `reports/CSYEN_Analytical_Report.docx`.
+Top events, capacity utilisation by category, and actual against forecast attendance.
+
+![Event performance and forecast dashboard](visuals/executive_community_dashboard_page2.png)
+
+## Tools
+
+Python (pandas, NumPy, Matplotlib, Seaborn) in Google Colab, and Power BI Desktop with DAX.
+
+## Repository guide
+
+- [`notebooks/`](notebooks/): data generation, cleaning, analysis and forecasting
+- [`data/processed/`](data/processed/): cleaned tables and summary outputs
+- [`dashboard/`](dashboard/): Power BI file
+- [`visuals/`](visuals/): charts and dashboard screenshots
 
 ## Limitations
 
-This project uses synthetic data designed to reflect plausible patterns; it illustrates a methodology rather than real organisational results. No-show and dropout associations identified here (lead time, event category, location) are correlational, not causal. The attendance forecast carries a real margin of error and should be read as a directional planning guide rather than a precise prediction.
+- The attendance differences between event categories were built into the data generator, so the analysis is recovering patterns I designed.
+- The upward attendance trend is largely a result of how the data was generated: participants join over time and can only register after joining. This affects the forecast.
+- Low capacity utilisation also reflects the generator, which spreads 5,000 registrations across 180 events.
+- There are 105 cases of the same person registered more than once for the same event. These have not been removed.
+- Postponed events include 134 records marked as attended, which needs correcting.
+- The relationships with lead time, category and location are associations, not proof of cause.
 
-
-Catherine Kamau
+**Catherine Kamau**
