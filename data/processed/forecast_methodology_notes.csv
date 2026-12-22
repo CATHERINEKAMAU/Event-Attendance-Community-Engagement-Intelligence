@@ -1,0 +1,5 @@
+Item,Detail
+Method used,Linear trend regression
+Test period MAE,88.4 attendees/month
+Test period MAPE,34.7%
+Limitation,"High month-to-month volatility in historical data limits forecast precision; treat forecast as directional trend indicator, not a precise planning figure"

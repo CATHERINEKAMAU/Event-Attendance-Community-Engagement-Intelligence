@@ -1,0 +1,174 @@
+event_id,total_registrations,total_attended,event_name,event_category,location,event_capacity,event_status,attendance_rate,capacity_utilisation
+E0002,5,3,Netball Tournament - Sep 2025 #2,Netball Tournament,Kisumu,50,Completed,0.6,0.06
+E0004,25,14,Community Networking Event - Mar 2026 #4,Community Networking Event,Nairobi,75,Completed,0.56,0.18666666666666668
+E0005,24,17,Netball Tournament - Jan 2026 #5,Netball Tournament,Mombasa,150,Completed,0.7083333333333334,0.11333333333333333
+E0006,17,13,Fitness Activity - Nov 2025 #6,Fitness Activity,Kisumu,75,Completed,0.7647058823529411,0.17333333333333334
+E0007,51,17,Community Networking Event - Aug 2026 #7,Community Networking Event,Mombasa,50,Completed,0.3333333333333333,0.34
+E0008,9,3,Youth Training Session - Oct 2025 #8,Youth Training Session,Nairobi,30,Completed,0.3333333333333333,0.1
+E0009,31,23,Netball Tournament - Apr 2026 #9,Netball Tournament,Mombasa,50,Completed,0.7419354838709677,0.46
+E0010,20,15,Youth Training Session - Feb 2026 #10,Youth Training Session,Nairobi,30,Completed,0.75,0.5
+E0011,20,13,Netball Tournament - Apr 2026 #11,Netball Tournament,Mombasa,50,Completed,0.65,0.26
+E0012,8,7,Netball Tournament - Oct 2025 #12,Netball Tournament,Kisumu,75,Completed,0.875,0.09333333333333334
+E0013,3,3,Netball Tournament - Aug 2025 #13,Netball Tournament,Kiambu,50,Completed,1.0,0.06
+E0014,29,16,Community Networking Event - Feb 2026 #14,Community Networking Event,Mombasa,50,Completed,0.5517241379310345,0.32
+E0015,34,17,Fitness Activity - Aug 2026 #15,Fitness Activity,Nakuru,75,Completed,0.5,0.22666666666666666
+E0016,41,30,Football Tournament - Sep 2026 #16,Football Tournament,Machakos,50,Completed,0.7317073170731707,0.6
+E0017,2,1,Community Networking Event - Aug 2025 #17,Community Networking Event,Nairobi,50,Completed,0.5,0.02
+E0018,13,8,Community Outreach - Oct 2025 #18,Community Outreach,Nairobi,50,Completed,0.6153846153846154,0.16
+E0019,52,22,Community Networking Event - Nov 2026 #19,Community Networking Event,Nairobi,30,Completed,0.4230769230769231,0.7333333333333333
+E0021,58,43,Youth Training Session - Nov 2026 #21,Youth Training Session,Machakos,50,Completed,0.7413793103448276,0.86
+E0022,26,17,Career Development Workshop - Feb 2026 #22,Career Development Workshop,Kiambu,75,Completed,0.6538461538461539,0.22666666666666666
+E0023,17,0,Community Outreach - Nov 2025 #23,Community Outreach,Machakos,30,Cancelled,0.0,0.0
+E0024,23,10,Community Networking Event - Apr 2026 #24,Community Networking Event,Kisumu,50,Completed,0.43478260869565216,0.2
+E0025,51,0,Community Networking Event - Aug 2026 #25,Community Networking Event,Nairobi,30,Cancelled,0.0,0.0
+E0027,45,24,Community Networking Event - Jun 2026 #27,Community Networking Event,Mombasa,30,Completed,0.5333333333333333,0.8
+E0028,38,0,Youth Training Session - Feb 2026 #28,Youth Training Session,Kiambu,75,Cancelled,0.0,0.0
+E0029,44,0,Career Development Workshop - Aug 2026 #29,Career Development Workshop,Kisumu,50,Cancelled,0.0,0.0
+E0030,18,9,Community Networking Event - Dec 2025 #30,Community Networking Event,Mombasa,75,Completed,0.5,0.12
+E0031,3,3,Youth Training Session - Sep 2025 #31,Youth Training Session,Nairobi,100,Completed,1.0,0.03
+E0032,35,24,Fitness Activity - Jun 2026 #32,Fitness Activity,Mombasa,50,Completed,0.6857142857142857,0.48
+E0033,3,2,Football Tournament - Aug 2025 #33,Football Tournament,Nairobi,50,Completed,0.6666666666666666,0.04
+E0034,63,41,Fitness Activity - Nov 2026 #34,Fitness Activity,Machakos,75,Completed,0.6507936507936508,0.5466666666666666
+E0035,51,0,Netball Tournament - Nov 2026 #35,Netball Tournament,Nairobi,30,Cancelled,0.0,0.0
+E0037,44,27,Fitness Activity - Jul 2026 #37,Fitness Activity,Kiambu,50,Completed,0.6136363636363636,0.54
+E0038,60,39,Netball Tournament - Oct 2026 #38,Netball Tournament,Kisumu,30,Completed,0.65,1.3
+E0039,3,2,Fitness Activity - Jul 2025 #39,Fitness Activity,Kisumu,50,Completed,0.6666666666666666,0.04
+E0040,34,24,Career Development Workshop - Jul 2026 #40,Career Development Workshop,Kisumu,75,Completed,0.7058823529411765,0.32
+E0041,32,18,Community Networking Event - Jul 2026 #41,Community Networking Event,Machakos,50,Completed,0.5625,0.36
+E0042,25,19,Fitness Activity - Mar 2026 #42,Fitness Activity,Mombasa,100,Completed,0.76,0.19
+E0043,1,0,Youth Training Session - Jul 2025 #43,Youth Training Session,Kiambu,50,Completed,0.0,0.0
+E0044,55,42,Football Tournament - Jun 2026 #44,Football Tournament,Nakuru,150,Completed,0.7636363636363637,0.28
+E0045,2,1,Football Tournament - Aug 2025 #45,Football Tournament,Nairobi,50,Postponed,0.5,0.02
+E0046,40,27,Career Development Workshop - Jun 2026 #46,Career Development Workshop,Nakuru,50,Completed,0.675,0.54
+E0047,30,19,Netball Tournament - Feb 2026 #47,Netball Tournament,Mombasa,30,Completed,0.6333333333333333,0.6333333333333333
+E0048,8,7,Netball Tournament - Sep 2025 #48,Netball Tournament,Kisumu,100,Completed,0.875,0.07
+E0049,37,17,Community Networking Event - May 2026 #49,Community Networking Event,Nakuru,50,Completed,0.4594594594594595,0.34
+E0050,14,11,Football Tournament - Oct 2025 #50,Football Tournament,Mombasa,75,Completed,0.7857142857142857,0.14666666666666667
+E0051,4,4,Fitness Activity - Jul 2025 #51,Fitness Activity,Nakuru,150,Completed,1.0,0.02666666666666667
+E0052,36,19,Community Networking Event - Jun 2026 #52,Community Networking Event,Mombasa,100,Completed,0.5277777777777778,0.19
+E0053,39,30,Netball Tournament - May 2026 #53,Netball Tournament,Kisumu,100,Completed,0.7692307692307693,0.3
+E0054,16,7,Youth Training Session - Dec 2025 #54,Youth Training Session,Nairobi,30,Completed,0.4375,0.23333333333333334
+E0055,40,24,Community Outreach - Oct 2026 #55,Community Outreach,Kiambu,50,Postponed,0.6,0.48
+E0056,66,40,Career Development Workshop - Oct 2026 #56,Career Development Workshop,Kisumu,150,Completed,0.6060606060606061,0.26666666666666666
+E0057,13,7,Youth Training Session - Dec 2025 #57,Youth Training Session,Nakuru,75,Completed,0.5384615384615384,0.09333333333333334
+E0058,16,6,Career Development Workshop - Oct 2025 #58,Career Development Workshop,Mombasa,100,Completed,0.375,0.06
+E0059,10,7,Youth Training Session - Aug 2025 #59,Youth Training Session,Nairobi,30,Completed,0.7,0.23333333333333334
+E0060,59,25,Community Networking Event - Sep 2026 #60,Community Networking Event,Nairobi,150,Completed,0.423728813559322,0.16666666666666666
+E0061,5,4,Football Tournament - Jul 2025 #61,Football Tournament,Nairobi,75,Completed,0.8,0.05333333333333334
+E0062,47,26,Community Networking Event - Apr 2026 #62,Community Networking Event,Kiambu,50,Completed,0.5531914893617021,0.52
+E0063,28,0,Netball Tournament - Jan 2026 #63,Netball Tournament,Machakos,100,Cancelled,0.0,0.0
+E0064,3,2,Fitness Activity - Jul 2025 #64,Fitness Activity,Mombasa,50,Postponed,0.6666666666666666,0.04
+E0065,21,13,Career Development Workshop - Jan 2026 #65,Career Development Workshop,Kisumu,100,Completed,0.6190476190476191,0.13
+E0066,3,1,Career Development Workshop - Jul 2025 #66,Career Development Workshop,Nairobi,50,Completed,0.3333333333333333,0.02
+E0067,31,19,Football Tournament - May 2026 #67,Football Tournament,Mombasa,50,Completed,0.6129032258064516,0.38
+E0068,33,26,Youth Training Session - Apr 2026 #68,Youth Training Session,Nairobi,30,Completed,0.7878787878787878,0.8666666666666667
+E0069,60,44,Football Tournament - Nov 2026 #69,Football Tournament,Kisumu,75,Completed,0.7333333333333333,0.5866666666666667
+E0070,47,29,Community Networking Event - Jul 2026 #70,Community Networking Event,Nairobi,75,Completed,0.6170212765957447,0.38666666666666666
+E0071,59,48,Netball Tournament - Oct 2026 #71,Netball Tournament,Kisumu,50,Completed,0.8135593220338984,0.96
+E0072,25,18,Netball Tournament - Mar 2026 #72,Netball Tournament,Kisumu,150,Completed,0.72,0.12
+E0073,2,2,Fitness Activity - Jul 2025 #73,Fitness Activity,Nairobi,30,Completed,1.0,0.06666666666666667
+E0074,15,10,Community Outreach - Dec 2025 #74,Community Outreach,Kiambu,30,Completed,0.6666666666666666,0.3333333333333333
+E0075,41,29,Netball Tournament - Apr 2026 #75,Netball Tournament,Nairobi,30,Completed,0.7073170731707317,0.9666666666666667
+E0076,30,0,Netball Tournament - Jun 2026 #76,Netball Tournament,Kisumu,30,Cancelled,0.0,0.0
+E0077,3,2,Football Tournament - Aug 2025 #77,Football Tournament,Mombasa,100,Completed,0.6666666666666666,0.02
+E0078,35,21,Netball Tournament - May 2026 #78,Netball Tournament,Nairobi,50,Completed,0.6,0.42
+E0079,32,24,Fitness Activity - Mar 2026 #79,Fitness Activity,Kiambu,75,Completed,0.75,0.32
+E0080,8,6,Fitness Activity - Oct 2025 #80,Fitness Activity,Kiambu,30,Completed,0.75,0.2
+E0081,44,30,Fitness Activity - Jun 2026 #81,Fitness Activity,Machakos,100,Completed,0.6818181818181818,0.3
+E0082,48,32,Community Outreach - Sep 2026 #82,Community Outreach,Nakuru,30,Completed,0.6666666666666666,1.0666666666666667
+E0083,45,28,Career Development Workshop - Jul 2026 #83,Career Development Workshop,Mombasa,30,Completed,0.6222222222222222,0.9333333333333333
+E0084,47,22,Community Networking Event - Sep 2026 #84,Community Networking Event,Mombasa,150,Completed,0.46808510638297873,0.14666666666666667
+E0085,50,36,Youth Training Session - Jul 2026 #85,Youth Training Session,Nakuru,50,Completed,0.72,0.72
+E0086,38,21,Community Outreach - May 2026 #86,Community Outreach,Nakuru,50,Completed,0.5526315789473685,0.42
+E0087,21,14,Community Outreach - Dec 2025 #87,Community Outreach,Nairobi,75,Completed,0.6666666666666666,0.18666666666666668
+E0088,49,25,Career Development Workshop - Nov 2026 #88,Career Development Workshop,Mombasa,30,Completed,0.5102040816326531,0.8333333333333334
+E0089,58,46,Football Tournament - Nov 2026 #89,Football Tournament,Machakos,30,Completed,0.7931034482758621,1.5333333333333334
+E0090,36,26,Youth Training Session - Jun 2026 #90,Youth Training Session,Nakuru,50,Completed,0.7222222222222222,0.52
+E0091,53,30,Career Development Workshop - Nov 2026 #91,Career Development Workshop,Nairobi,50,Completed,0.5660377358490566,0.6
+E0092,28,18,Community Outreach - Mar 2026 #92,Community Outreach,Nairobi,75,Completed,0.6428571428571429,0.24
+E0093,6,4,Career Development Workshop - Sep 2025 #93,Career Development Workshop,Nakuru,30,Completed,0.6666666666666666,0.13333333333333333
+E0094,53,23,Career Development Workshop - Aug 2026 #94,Career Development Workshop,Kiambu,75,Completed,0.4339622641509434,0.30666666666666664
+E0095,9,5,Fitness Activity - Sep 2025 #95,Fitness Activity,Machakos,150,Completed,0.5555555555555556,0.03333333333333333
+E0096,37,22,Community Networking Event - Aug 2026 #96,Community Networking Event,Nairobi,30,Postponed,0.5945945945945946,0.7333333333333333
+E0097,14,4,Community Networking Event - Dec 2025 #97,Community Networking Event,Kisumu,75,Completed,0.2857142857142857,0.05333333333333334
+E0098,26,13,Fitness Activity - Apr 2026 #98,Fitness Activity,Nairobi,50,Completed,0.5,0.26
+E0099,29,18,Football Tournament - May 2026 #99,Football Tournament,Nairobi,75,Completed,0.6206896551724138,0.24
+E0100,8,5,Youth Training Session - Sep 2025 #100,Youth Training Session,Kiambu,75,Completed,0.625,0.06666666666666667
+E0101,6,4,Community Outreach - Sep 2025 #101,Community Outreach,Nairobi,75,Postponed,0.6666666666666666,0.05333333333333334
+E0102,29,10,Community Networking Event - May 2026 #102,Community Networking Event,Nairobi,50,Completed,0.3448275862068966,0.2
+E0103,45,24,Community Outreach - Apr 2026 #103,Community Outreach,Kiambu,50,Completed,0.5333333333333333,0.48
+E0104,32,19,Netball Tournament - Apr 2026 #104,Netball Tournament,Nairobi,30,Completed,0.59375,0.6333333333333333
+E0105,45,31,Youth Training Session - Sep 2026 #105,Youth Training Session,Nakuru,50,Completed,0.6888888888888889,0.62
+E0106,49,26,Community Networking Event - Aug 2026 #106,Community Networking Event,Machakos,30,Completed,0.5306122448979592,0.8666666666666667
+E0107,11,6,Community Networking Event - Dec 2025 #107,Community Networking Event,Nairobi,50,Completed,0.5454545454545454,0.12
+E0108,58,0,Community Outreach - Sep 2026 #108,Community Outreach,Nairobi,30,Cancelled,0.0,0.0
+E0109,40,25,Netball Tournament - Jun 2026 #109,Netball Tournament,Machakos,50,Completed,0.625,0.5
+E0110,43,34,Netball Tournament - Sep 2026 #110,Netball Tournament,Kiambu,30,Completed,0.7906976744186046,1.1333333333333333
+E0111,1,0,Community Networking Event - Jul 2025 #111,Community Networking Event,Machakos,75,Completed,0.0,0.0
+E0112,34,13,Community Networking Event - Jun 2026 #112,Community Networking Event,Nairobi,50,Completed,0.38235294117647056,0.26
+E0113,45,30,Community Outreach - Sep 2026 #113,Community Outreach,Machakos,100,Postponed,0.6666666666666666,0.3
+E0114,30,21,Youth Training Session - Mar 2026 #114,Youth Training Session,Nakuru,30,Completed,0.7,0.7
+E0115,1,1,Netball Tournament - Aug 2025 #115,Netball Tournament,Kiambu,150,Completed,1.0,0.006666666666666667
+E0116,4,3,Fitness Activity - Aug 2025 #116,Fitness Activity,Machakos,100,Completed,0.75,0.03
+E0117,35,28,Netball Tournament - Aug 2026 #117,Netball Tournament,Mombasa,100,Completed,0.8,0.28
+E0118,40,25,Fitness Activity - Jun 2026 #118,Fitness Activity,Nairobi,75,Completed,0.625,0.3333333333333333
+E0119,58,29,Community Networking Event - Nov 2026 #119,Community Networking Event,Nairobi,30,Completed,0.5,0.9666666666666667
+E0120,19,13,Youth Training Session - Nov 2025 #120,Youth Training Session,Nairobi,30,Completed,0.6842105263157895,0.43333333333333335
+E0121,4,0,Netball Tournament - Jul 2025 #121,Netball Tournament,Mombasa,100,Cancelled,0.0,0.0
+E0122,20,11,Community Networking Event - Nov 2025 #122,Community Networking Event,Nakuru,50,Completed,0.55,0.22
+E0123,40,21,Career Development Workshop - Sep 2026 #123,Career Development Workshop,Nairobi,30,Completed,0.525,0.7
+E0124,2,1,Community Networking Event - Jul 2025 #124,Community Networking Event,Nairobi,50,Completed,0.5,0.02
+E0125,13,0,Fitness Activity - Oct 2025 #125,Fitness Activity,Kiambu,75,Cancelled,0.0,0.0
+E0126,8,7,Football Tournament - Aug 2025 #126,Football Tournament,Nairobi,75,Completed,0.875,0.09333333333333334
+E0127,22,10,Community Networking Event - Feb 2026 #127,Community Networking Event,Nakuru,150,Completed,0.45454545454545453,0.06666666666666667
+E0128,42,27,Youth Training Session - Jun 2026 #128,Youth Training Session,Kisumu,50,Completed,0.6428571428571429,0.54
+E0129,31,18,Community Outreach - Jun 2026 #129,Community Outreach,Mombasa,75,Completed,0.5806451612903226,0.24
+E0130,48,27,Fitness Activity - Jul 2026 #130,Fitness Activity,Nairobi,100,Completed,0.5625,0.27
+E0132,8,3,Community Networking Event - Nov 2025 #132,Community Networking Event,Nakuru,30,Completed,0.375,0.1
+E0133,47,26,Community Networking Event - Sep 2026 #133,Community Networking Event,Kisumu,30,Completed,0.5531914893617021,0.8666666666666667
+E0134,46,33,Netball Tournament - Jun 2026 #134,Netball Tournament,Kiambu,100,Completed,0.717391304347826,0.33
+E0135,40,35,Football Tournament - Jun 2026 #135,Football Tournament,Nairobi,150,Completed,0.875,0.23333333333333334
+E0136,48,23,Fitness Activity - Sep 2026 #136,Fitness Activity,Nakuru,75,Completed,0.4791666666666667,0.30666666666666664
+E0137,11,6,Youth Training Session - Sep 2025 #137,Youth Training Session,Nairobi,100,Completed,0.5454545454545454,0.06
+E0138,8,7,Netball Tournament - Nov 2025 #138,Netball Tournament,Nakuru,50,Completed,0.875,0.14
+E0139,49,33,Fitness Activity - Jun 2026 #139,Fitness Activity,Kisumu,75,Completed,0.673469387755102,0.44
+E0140,40,0,Career Development Workshop - Jul 2026 #140,Career Development Workshop,Nairobi,100,Cancelled,0.0,0.0
+E0141,35,26,Youth Training Session - May 2026 #141,Youth Training Session,Nakuru,30,Completed,0.7428571428571429,0.8666666666666667
+E0142,31,25,Netball Tournament - Mar 2026 #142,Netball Tournament,Nairobi,75,Completed,0.8064516129032258,0.3333333333333333
+E0143,25,0,Youth Training Session - Feb 2026 #143,Youth Training Session,Machakos,75,Cancelled,0.0,0.0
+E0144,10,5,Community Outreach - Oct 2025 #144,Community Outreach,Nairobi,50,Completed,0.5,0.1
+E0145,2,0,Youth Training Session - Jul 2025 #145,Youth Training Session,Kisumu,75,Completed,0.0,0.0
+E0146,18,11,Netball Tournament - Dec 2025 #146,Netball Tournament,Kisumu,30,Completed,0.6111111111111112,0.36666666666666664
+E0147,45,0,Football Tournament - Nov 2026 #147,Football Tournament,Kisumu,150,Cancelled,0.0,0.0
+E0148,57,37,Community Outreach - Nov 2026 #148,Community Outreach,Kiambu,30,Completed,0.6491228070175439,1.2333333333333334
+E0149,46,35,Football Tournament - Jul 2026 #149,Football Tournament,Mombasa,100,Completed,0.7608695652173914,0.35
+E0150,14,11,Netball Tournament - Oct 2025 #150,Netball Tournament,Mombasa,100,Completed,0.7857142857142857,0.11
+E0151,29,18,Community Networking Event - Mar 2026 #151,Community Networking Event,Mombasa,75,Completed,0.6206896551724138,0.24
+E0152,18,15,Fitness Activity - Mar 2026 #152,Fitness Activity,Machakos,50,Completed,0.8333333333333334,0.3
+E0153,49,40,Netball Tournament - Sep 2026 #153,Netball Tournament,Nairobi,150,Postponed,0.8163265306122449,0.26666666666666666
+E0154,25,16,Career Development Workshop - Jan 2026 #154,Career Development Workshop,Kiambu,30,Completed,0.64,0.5333333333333333
+E0155,35,30,Football Tournament - Apr 2026 #155,Football Tournament,Kiambu,50,Completed,0.8571428571428571,0.6
+E0156,54,32,Community Networking Event - Oct 2026 #156,Community Networking Event,Nakuru,75,Completed,0.5925925925925926,0.4266666666666667
+E0157,22,0,Community Outreach - Jan 2026 #157,Community Outreach,Mombasa,100,Cancelled,0.0,0.0
+E0158,11,5,Career Development Workshop - Oct 2025 #158,Career Development Workshop,Mombasa,30,Completed,0.45454545454545453,0.16666666666666666
+E0159,17,12,Netball Tournament - Oct 2025 #159,Netball Tournament,Nairobi,50,Completed,0.7058823529411765,0.24
+E0160,8,8,Netball Tournament - Aug 2025 #160,Netball Tournament,Kiambu,50,Completed,1.0,0.16
+E0161,42,30,Football Tournament - Sep 2026 #161,Football Tournament,Kisumu,30,Completed,0.7142857142857143,1.0
+E0162,19,15,Netball Tournament - Dec 2025 #162,Netball Tournament,Machakos,100,Completed,0.7894736842105263,0.15
+E0163,47,33,Netball Tournament - Sep 2026 #163,Netball Tournament,Machakos,75,Completed,0.7021276595744681,0.44
+E0164,11,5,Career Development Workshop - Sep 2025 #164,Career Development Workshop,Nairobi,50,Completed,0.45454545454545453,0.1
+E0165,35,18,Career Development Workshop - May 2026 #165,Career Development Workshop,Kiambu,75,Completed,0.5142857142857142,0.24
+E0166,33,11,Career Development Workshop - Jun 2026 #166,Career Development Workshop,Mombasa,50,Postponed,0.3333333333333333,0.22
+E0167,4,2,Football Tournament - Aug 2025 #167,Football Tournament,Nairobi,150,Completed,0.5,0.013333333333333334
+E0168,36,15,Community Networking Event - Apr 2026 #168,Community Networking Event,Nakuru,150,Completed,0.4166666666666667,0.1
+E0169,29,15,Community Outreach - Apr 2026 #169,Community Outreach,Kisumu,30,Completed,0.5172413793103449,0.5
+E0170,11,10,Youth Training Session - Nov 2025 #170,Youth Training Session,Nairobi,50,Completed,0.9090909090909091,0.2
+E0171,20,11,Community Networking Event - Dec 2025 #171,Community Networking Event,Mombasa,50,Completed,0.55,0.22
+E0172,41,24,Community Outreach - Jun 2026 #172,Community Outreach,Kiambu,50,Completed,0.5853658536585366,0.48
+E0173,53,30,Career Development Workshop - Nov 2026 #173,Career Development Workshop,Machakos,150,Completed,0.5660377358490566,0.2
+E0174,27,23,Youth Training Session - Jan 2026 #174,Youth Training Session,Nairobi,100,Completed,0.8518518518518519,0.23
+E0175,13,8,Community Outreach - Oct 2025 #175,Community Outreach,Kiambu,30,Completed,0.6153846153846154,0.26666666666666666
+E0176,15,9,Youth Training Session - Jan 2026 #176,Youth Training Session,Nairobi,50,Completed,0.6,0.18
+E0177,11,9,Community Outreach - Nov 2025 #177,Community Outreach,Machakos,75,Completed,0.8181818181818182,0.12
+E0178,26,20,Football Tournament - Feb 2026 #178,Football Tournament,Nairobi,50,Completed,0.7692307692307693,0.4
+E0179,54,27,Career Development Workshop - Nov 2026 #179,Career Development Workshop,Kiambu,150,Completed,0.5,0.18
